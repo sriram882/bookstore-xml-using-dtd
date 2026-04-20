@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!DOCTYPE bookstore SYSTEM "b.dtd">
+<bookstore>
+<book>
+<title>XML</title>
+<author>John</author>
+<price>500</price>
+</book>
+</bookstore>
